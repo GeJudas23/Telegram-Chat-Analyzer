@@ -1,0 +1,16 @@
+[project]
+name = "telegram-analyzer"
+version = "0.1.0"
+description = "Приложение для анализа Telegram-переписки"
+authors = [{name = "GeJudas"}]
+requires-python = ">=3.10"
+dependencies = [
+    "pandas",
+    "matplotlib",
+    "seaborn",
+    "nltk",
+    "wordcloud",
+    "tqdm",
+    "plotly>=6.1.2",
+]
+
